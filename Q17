@@ -1,0 +1,7 @@
+What are negative indexes and why are they used? 
+Negative indexes are used to access elements from the end of a list, string, or tuple
+
+why are they used? 
+    You want last value
+    You don’t know total length
+    Easier than calculating length manually     

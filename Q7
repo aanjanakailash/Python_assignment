@@ -1,0 +1,12 @@
+#7 How memory is managed in Python? 
+ Python manages memory automatically.
+
+Python uses:
+
+Memory Manager
+Garbage Collection
+
+So programmers do not need to free memory manually like in some other languages.
+ Humans created programming languages that require manual memory handling, then
+  created new languages to fix the suffering caused by the old ones. An endless
+   repair cycle. Very inspirational.

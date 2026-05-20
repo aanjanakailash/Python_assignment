@@ -1,0 +1,16 @@
+ #What is List? How will you reverse a list? 
+ A list is a collection of multiple items stored in a single variable.
+ 
+ Lists are:
+        Ordered
+        Changeable (mutable)
+        Allow duplicate values
+
+ How to reverse a list?
+ 
+Method 1: Using reverse() method
+l1 = [1, 2, 3, 4]
+
+l1.reverse()
+
+print(l1)
